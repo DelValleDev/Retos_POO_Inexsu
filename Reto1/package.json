@@ -1,0 +1,11 @@
+{
+  "name": "reto2",
+  "version": "1.0.0",
+  "description": "Reto #1 de POO (Inexsu/Coordinadora)",
+  "license": "ISC",
+  "author": "Samuel Restrepo",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
